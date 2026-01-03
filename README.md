@@ -1,4 +1,4 @@
-# Google-Cybersecurity-Professional
+# Google-Cybersecurity-Professional-Certification
 Google Cybersecurity Professional Certificate <br />
 https://www.coursera.org/professional-certificates/google-cybersecurity <br />
 
